@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Task Desk</string>
+    <string name="add_task">Add task</string>
+    <string name="add_task_title">New task</string>
+    <string name="back">Back</string>
+    <string name="change_photo">Photo selected — tap to change</string>
+    <string name="photo_preview">Selected task photo preview</string>
+    <string name="task_photo">Task photo</string>
+    <string name="title_required">Enter a task title</string>
+    <string name="location_required">Enter a location</string>
+    <string name="task_saved">Task saved</string>
+    <string name="save_failed">Could not save the task. Please try again.</string>
+    <string name="priority_format">Priority · %1$s</string>
+    <plurals name="task_count">
+        <item quantity="one">%d task</item>
+        <item quantity="other">%d tasks</item>
+    </plurals>
+    <string-array name="task_statuses">
+        <item>Pending</item>
+        <item>In Progress</item>
+        <item>Completed</item>
+    </string-array>
+    <string-array name="task_priorities">
+        <item>Low</item>
+        <item>Medium</item>
+        <item>High</item>
+        <item>Critical</item>
+    </string-array>
+</resources>
